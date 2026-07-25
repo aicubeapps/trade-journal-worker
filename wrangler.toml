@@ -1,0 +1,17 @@
+name = "trade-journal-worker"
+main = "src/worker.js"
+compatibility_date = "2024-01-01"
+
+# ── Secrets ────────────────────────────────────────────────────────────────────
+# Do NOT put secret values here. Set them via CF Dashboard or wrangler CLI:
+#
+#   npx wrangler secret put GEMINI_API_KEY
+#   npx wrangler secret put DISCORD_TOKEN
+#
+# Required:
+#   GEMINI_API_KEY  — needed for PnL Tracker AI features
+#
+# Optional:
+#   DISCORD_TOKEN   — only needed if you want Discord feed in the journal
+#                     Use your personal Discord user token (not a bot token)
+#                     Get it from: Discord → DevTools → Network → any API request → Authorization header
